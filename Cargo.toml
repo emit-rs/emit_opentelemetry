@@ -32,12 +32,8 @@ package = "emit"
 features = ["std"]
 default-features = false
 
-[dependencies.opentelemetry_sdk]
-version = "0.32"
-features = ["logs", "trace"]
-
 [dependencies.opentelemetry]
-version = "0.32"
+version = "0.33"
 features = ["logs", "trace"]
 
 [dependencies.serde]
@@ -48,11 +44,11 @@ version = "2"
 features = ["implicit_rt"]
 
 [dev-dependencies.opentelemetry_sdk]
-version = "0.32"
+version = "0.33"
 features = ["logs", "trace", "testing"]
 
 [dev-dependencies.opentelemetry-stdout]
-version = "0.32"
+version = "0.33"
 features = ["logs", "trace"]
 
 [dev-dependencies.serde]
